@@ -1,2 +1,0 @@
-# Novalito-casa
-catalogo inmobiliario
